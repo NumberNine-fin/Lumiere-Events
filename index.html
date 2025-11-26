@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumiere Events</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+<body class="bg-[#0a1a2f] text-white">
+
+  <!-- Header -->
+  <header class="bg-[#0a1a2f] text-gold p-5 flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-yellow-400">Lumiere Events</h1>
+    <nav class="space-x-6 hidden md:flex">
+      <a href="#about" class="hover:text-yellow-400">About</a>
+      <a href="#expertise" class="hover:text-yellow-400">Our Expertise</a>
+      <a href="#portfolio" class="hover:text-yellow-400">Portfolio</a>
+      <a href="#reviews" class="hover:text-yellow-400">Reviews</a>
+      <a href="#contact" class="hover:text-yellow-400">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative h-[80vh] flex items-center justify-center text-center bg-cover bg-center" 
+           style="background-image: url('party2.JPG');">
+    <div class="absolute inset-0 bg-black/60"></div>
+    <div class="relative z-10">
+      <h2 class="text-4xl md:text-6xl font-bold mb-4 text-yellow-400">Illuminate Your Story</h2>
+      <p class="text-lg mb-6 text-yellow-400">Crafting unforgettable moments with elegance & artistry</p>
+      <a href="#contact" class="px-6 py-3 bg-yellow-400 text-black font-semibold rounded-md hover:bg-yellow-500">
+        Start Your Journey
+      </a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 bg-gray-800 text-center px-6">
+  <h3 class="text-3xl font-bold text-yellow-400 mb-6">About Us</h3>
+  <p class="max-w-3xl mx-auto text-gray-300 mb-8">
+    At Lumiere Events, we specialize in creating timeless weddings, stylish corporate gatherings, 
+    intimate parties, and grand ballroom experiences. With a passion for detail and creativity, 
+    we ensure every event reflects your unique story.
+  </p>
+
+  <div class="max-w-3xl mx-auto text-gray-300 space-y-6">
+    <div>
+      <p class="font-bold text-yellow-400">Our Vision</p>
+      <p>
+        To be a trusted and loyal event partner that upholds brand quality, prioritizes consumer needs, 
+        and continuously creates unforgettable experiences that last a lifetime.
+      </p>
+    </div>
+
+    <div>
+      <p class="font-bold text-yellow-400">Our Mission</p>
+      <ul class="list-none space-y-2">
+        <li>• To realize every customer’s dream event with creativity, precision, and elegance.</li>
+        <li>• To deliver exceptional service while maintaining the highest standard of quality.</li>
+        <li>• To listen and adapt to each client’s unique needs, ensuring their story shines through every detail.</li>
+        <li>• To build lasting relationships based on loyalty, trust, and shared celebration of life’s special moments.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Our Expertise -->
+  <section id="expertise" class="py-16 bg-gradient-to-r from-[#0a1a2f] to-gray-900 px-6">
+    <h3 class="text-3xl font-bold text-yellow-400 text-center mb-10">Our Expertise</h3>
+    <div class="grid md:grid-cols-4 gap-8 text-center">
+      <div class="p-6 bg-[#13294b] rounded-lg shadow-lg">
+        <h4 class="text-xl font-semibold text-yellow-400">Wedding</h4>
+        <p class="text-gray-300">Crafting timeless moments of love.</p>
+      </div>
+      <div class="p-6 bg-[#13294b] rounded-lg shadow-lg">
+        <h4 class="text-xl font-semibold text-yellow-400">Corporate</h4>
+        <p class="text-gray-300">Professional and impactful gatherings.</p>
+      </div>
+      <div class="p-6 bg-[#13294b] rounded-lg shadow-lg">
+        <h4 class="text-xl font-semibold text-yellow-400">Party</h4>
+        <p class="text-gray-300">Stylish and joyful celebrations.</p>
+      </div>
+      <div class="p-6 bg-[#13294b] rounded-lg shadow-lg">
+        <h4 class="text-xl font-semibold text-yellow-400">Ballroom</h4>
+        <p class="text-gray-300">Elegant and grand experiences.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="py-16 bg-[#0a1a2f] px-6">
+    <h3 class="text-3xl font-bold text-yellow-400 text-center mb-10">Our Portfolio</h3>
+    <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-6 max-w-6xl mx-auto">
+      <div class="relative group">
+        <img src="wedding2.JPG" alt="Wedding Event" class="rounded-lg shadow-lg w-full h-64 object-cover">
+        <div class="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <span class="text-yellow-400 font-semibold">Wedding</span>
+        </div>
+      </div>
+      <div class="relative group">
+        <img src="corporate2.JPG" alt="Corporate Event" class="rounded-lg shadow-lg w-full h-64 object-cover">
+        <div class="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <span class="text-yellow-400 font-semibold">Corporate</span>
+        </div>
+      </div>
+      <div class="relative group">
+        <img src="party.JPG" alt="Party Event" class="rounded-lg shadow-lg w-full h-64 object-cover">
+        <div class="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <span class="text-yellow-400 font-semibold">Party</span>
+        </div>
+      </div>
+      <div class="relative group">
+        <img src="ballroom.JPG" alt="Ballroom Event" class="rounded-lg shadow-lg w-full h-64 object-cover">
+        <div class="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <span class="text-yellow-400 font-semibold">Ballroom</span>
+        </div>
+      </div>
+      <div class="relative group">
+        <img src="party2.JPG" alt="Elegant Event"  class="rounded-lg shadow-lg w-full h-64 object-cover">
+        <div class="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <span class="text-yellow-400 font-semibold">Special Event</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="py-16 bg-gray-800 px-6">
+    <h3 class="text-3xl font-bold text-yellow-400 text-center mb-10">Client Reviews</h3>
+    <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+      <div class="bg-[#13294b] p-6 rounded-lg shadow-lg">
+        <p class="italic text-gray-300">"A dream come true! The team made our wedding unforgettable."</p>
+        <h4 class="mt-4 font-semibold text-yellow-400">Vincent & Yoshe — Wedding</h4>
+      </div>
+      <div class="bg-[#13294b] p-6 rounded-lg shadow-lg">
+        <p class="italic text-gray-300">"Everything was handled with so much care and elegance."</p>
+        <h4 class="mt-4 font-semibold text-yellow-400">Alif & Tina — Wedding</h4>
+      </div>
+      <div class="bg-[#13294b] p-6 rounded-lg shadow-lg">
+        <p class="italic text-gray-300">"Professional execution for our brand event, highly recommend."</p>
+        <h4 class="mt-4 font-semibold text-yellow-400">HSCO.id — Corporate</h4>
+      </div>
+      <div class="bg-[#13294b] p-6 rounded-lg shadow-lg">
+        <p class="italic text-gray-300">"Flawless organization for our product launch!"</p>
+        <h4 class="mt-4 font-semibold text-yellow-400">Hairpro.id — Corporate</h4>
+      </div>
+      <div class="bg-[#13294b] p-6 rounded-lg shadow-lg">
+        <p class="italic text-gray-300">"The decoration made our party vibrant, fun, yet elegant."</p>
+        <h4 class="mt-4 font-semibold text-yellow-400">Modista — Party</h4>
+      </div>
+      <div class="bg-[#13294b] p-6 rounded-lg shadow-lg">
+        <p class="italic text-gray-300">"Our celebration felt alive with stunning details everywhere."</p>
+        <h4 class="mt-4 font-semibold text-yellow-400">Tuahmiko — Party</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 bg-gradient-to-r from-[#0a1a2f] to-gray-900 px-6">
+    <h2 class="text-3xl font-bold text-yellow-400 text-center mb-10">Contact Us</h2>
+    <form class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+      <div class="flex flex-col">
+        <label for="name" class="mb-2 font-semibold text-yellow-400">Name:</label>
+        <input type="text" id="name" name="name" required
+          class="p-3 rounded-md border border-yellow-400 bg-white text-black">
+      </div>
+
+      <div class="flex flex-col">
+        <label for="email" class="mb-2 font-semibold text-yellow-400">Email:</label>
+        <input type="email" id="email" name="email" required
+          class="p-3 rounded-md border border-yellow-400 bg-white text-black">
+      </div>
+
+      <div class="flex flex-col">
+        <label for="eventType" class="mb-2 font-semibold text-yellow-400">Event Type:</label>
+        <select id="eventType" name="eventType" required
+          class="p-3 rounded-md border border-yellow-400 bg-white text-black">
+          <option value="wedding">Wedding</option>
+          <option value="corporate">Corporate</option>
+          <option value="party">Party</option>
+          <option value="ballroom">Ballroom</option>
+          <option value="special">Special Request</option>
+        </select>
+      </div>
+
+      <div class="flex flex-col">
+        <label for="eventDate" class="mb-2 font-semibold text-yellow-400">Event Date:</label>
+        <input type="date" id="eventDate" name="eventDate" required
+          class="p-3 rounded-md border border-yellow-400 bg-white text-black">
+      </div>
+
+      <div class="flex flex-col md:col-span-2">
+        <label for="venue" class="mb-2 font-semibold text-yellow-400">Event Venue:</label>
+        <input type="text" id="venue" name="venue" required
+          class="p-3 rounded-md border border-yellow-400 bg-white text-black">
+      </div>
+
+      <div class="flex flex-col md:col-span-2">
+        <label for="request" class="mb-2 font-semibold text-yellow-400">Client Request (Optional):</label>
+        <textarea id="request" name="request"
+          class="p-3 rounded-md border border-yellow-400 bg-white text-black min-h-[120px]"></textarea>
+      </div>
+
+      <div class="md:col-span-2 flex justify-center">
+        <button type="submit"
+          class="px-8 py-3 bg-yellow-400 text-black font-semibold rounded-md hover:bg-yellow-500 transition">
+          Submit
+        </button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#0a1a2f] text-center py-6 text-gray-400">
+    © 2025 Lumiere Events. All rights reserved.
+  </footer>
+
+</body>
+</html>
